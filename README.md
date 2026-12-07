@@ -73,7 +73,6 @@ Além da parte técnica, tenho formação em liderança, gestão ágil, atendime
 <summary><b>Mais projetos</b></summary>
 
 - 💿 *[WinParaUSB](https://github.com/HenriqueAlvesAlmeida/winparausb)* - Instala o Windows a partir da ISO oficial em um HD/SSD externo (Windows portátil) ou em outro disco interno.
-- 🧑‍💻 *[GitHub Perfil Pro](https://github.com/HenriqueAlvesAlmeida/github-perfil-pro)* - Monta um perfil profissional no GitHub a partir dos seus projetos: README do perfil, README de cada projeto, licença e código filtrado.
 
 </details>
 
@@ -147,8 +146,8 @@ Todos os projetos daqui foram criados com *Vibe Coding*. Eu atuo como responsáv
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HenriqueAlvesAlmeida&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="estatísticas"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenriqueAlvesAlmeida&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="linguagens"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HenriqueAlvesAlmeida&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="estatísticas"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenriqueAlvesAlmeida&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="linguagens"/>
 </p>
 
 <p align="center">
