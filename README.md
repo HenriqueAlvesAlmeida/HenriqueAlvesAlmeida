@@ -1,0 +1,137 @@
+<h1 align="center">Olá, eu sou o Henrique Alves 👋</h1>
+<p align="center"><b>Desenvolvedor de software · Tecnólogo em Análise e Desenvolvimento de Sistemas · Ferramentas para Windows, suporte de TI e segurança</b></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/henrique-alves-020566163/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://komarev.com/ghpvc/?username=HenriqueAlvesAlmeida&label=Visitas&color=0e75b6&style=for-the-badge" alt="visitas"/>
+</p>
+
+## 👤 Sobre mim
+
+Sou desenvolvedor de software, formado como *Tecnólogo em Análise e Desenvolvimento de Sistemas* pela Universidade Estácio de Sá, onde também concluí o *MBA em Gestão Comercial e Vendas*. Comecei na programação em 2018, com desenvolvimento web (HTML5, CSS3 e JavaScript) na Impacta. Hoje meu foco é criar aplicativos desktop para Windows que resolvem problemas reais de hardware, suporte e segurança.
+
+Aprendo resolvendo problemas de verdade. Quando algo falha num computador (um SSD com capacidade falsa, uma BIOS que perde a configuração, um teclado com tecla falhando, uma máquina invadida), eu investigo a causa até o fim e transformo a solução numa ferramenta que qualquer pessoa consegue usar.
+
+Já desenvolvi *8 aplicativos para Windows* em C#, PowerShell, Python e JavaScript. Eles leem S.M.A.R.T. e NVMe direto do driver, analisam o log de eventos do Windows, caçam a persistência de malware, instalam o Windows em disco externo e capturam o teclado em baixo nível. Todos têm laudo técnico, modo demonstração e foco em segurança: nada é apagado sem confirmação e tudo pode ser desfeito.
+
+Além da parte técnica, tenho formação em liderança, gestão ágil, atendimento e vendas (Enap, Alura, Sebrae e Fundação Bradesco). Isso me ajuda a entender o problema do lado de quem usa, explicar soluções técnicas de forma simples e trabalhar bem em equipe.
+
+- 🔭 Agora estou construindo: *Teclado Total 1.4 (teste, diagnóstico e reparo de teclados) e AnimaWall 4.0*
+- 🌱 Aprendendo: .NET moderno, redes, segurança no Windows e boas práticas de engenharia de software
+- 💬 Fale comigo sobre: diagnóstico de hardware, SSDs falsificados, remoção de malware, automação no Windows, emulação e IA aplicada ao desenvolvimento
+- 📍 Brasil
+- ⚡ Curiosidade: meu primeiro app nasceu depois de ser hackeado e comprar SSDs que não passavam de 40 GB
+
+## 🧰 O que eu faço
+
+| Área | O que eu faço |
+|---|---|
+| *💻 Desenvolvimento de software* | Análise de requisitos e desenvolvimento de aplicativos desktop para Windows em C# (.NET Framework, WinForms), PowerShell (WPF), Python (PySide6) e JavaScript (Electron), com acesso nativo ao sistema (WMI, IOCTL, Raw Input, ganchos de teclado). Base em desenvolvimento web com HTML5, CSS3 e JavaScript. Documentação, modo demonstração e testes em cada projeto. |
+| *🛡️ Segurança da informação* | Remoção de malware e análise de persistência (inicialização, serviços, tarefas, WMI, IFEO, hosts, proxy/PAC, extensões de navegador), quarentena com restauração, consulta de hash no VirusTotal e recuperação de máquinas comprometidas. |
+| *🖥️ Suporte e infraestrutura de TI* | Configuração e manutenção do Windows 10/11, drivers, atualizações, tarefas agendadas, automação com PowerShell, fundamentos de redes de computadores, leitura do log de eventos e laudos técnicos em HTML. |
+| *🔧 Diagnóstico de hardware e manutenção* | SSD, HD, NVMe, memória, placa-mãe, bateria da BIOS e teclado; detecção de discos com capacidade falsificada; montagem, formatação e instalação do Windows, inclusive Windows portátil em disco externo. |
+| *📈 Gestão, liderança e atendimento* | MBA em Gestão Comercial e Vendas e cursos de liderança de equipes de alta performance, Agile Coach, mentoria e atendimento ao cliente. Junto a visão técnica com a de negócio e a do usuário final. |
+
+## 🧭 Como eu trabalho
+
+- *Diagnóstico antes da solução:* descubro a causa com evidência, não com tentativa e erro.
+- *Segurança em primeiro lugar:* testes somente leitura por padrão, confirmação antes de apagar, ponto de restauração e quarentena.
+- *Ferramenta para quem não é técnico:* interface em português, passo a passo e laudo para imprimir ou enviar.
+- *Visão de negócio:* cada projeto nasce de uma dor real de quem usa o computador e é pensado para ser útil, vendável e fácil de manter.
+- *Código aberto e documentado:* cada projeto explica por que existe, como funciona e como usar.
+
+## 🤖 Como eu construo: Vibe Coding com IA
+
+Todos os projetos daqui foram criados com *Vibe Coding*. Eu atuo como responsável técnico: identifico o problema, pesquiso a causa, defino o que o programa precisa fazer, testo no meu computador e reviso cada versão. A escrita do código é feita em parceria com o *Claude*, a IA da Anthropic. A ideia, os testes, as decisões e a responsabilidade são minhas; a IA é minha dupla de programação. O código fica aberto para quem quiser conferir, aprender ou melhorar.
+
+```text
+💡 problema real  →  🗣️ descrevo para a IA  →  🧪 testo no meu PC  →  🔍 reviso  →  🚀 publico
+```
+
+## 🚀 Projetos em destaque
+
+| | Projeto | O que faz | Feito com |
+|:-:|---|---|---|
+| 💽 | *[Saúde dos Discos](https://github.com/HenriqueAlvesAlmeida/saude-dos-discos)* | Verifica a saúde de SSDs, HDs, NVMe e pendrives no Windows e desmascara discos com capacidade falsificada. | C#, .NET Framework 4.8, WinForms |
+| 🛡️ | *[Caça-Ameaças](https://github.com/HenriqueAlvesAlmeida/caca-ameacas)* | Removedor de vírus e de "coisas estranhas" para Windows: usa o motor do Defender e ainda vasculha os esconderijos que os vírus usam para voltar. | C#, .NET Framework 4.8, Microsoft Defender |
+| 🔋 | *[Diagnóstico de Inicialização](https://github.com/HenriqueAlvesAlmeida/diagnostico-inicializacao)* | Descobre por que o PC liga com a tela "Please enter setup to recover BIOS setting - Press F1" e diz como resolver. | C#, .NET Framework 4.8, WMI |
+| ⌨️ | *[Teclado Total](https://github.com/HenriqueAlvesAlmeida/teclado-total)* | Testa cada tecla do teclado, diagnostica e repara falhas no Windows, testa os LEDs e ainda ensina digitação. | C#, .NET Framework 4.8, WinForms |
+| 🎮 | *[RetroHub](https://github.com/HenriqueAlvesAlmeida/retrohub)* | Central de jogos para Windows: junta PS1, PS2, PS3, PSP, Nintendo e Mega Drive numa só tela, com capas, favoritos e controle. | JavaScript, Electron, Node.js |
+| 🌌 | *[AnimaWall](https://github.com/HenriqueAlvesAlmeida/animawall)* | Wallpapers animados e mundos 3D vivos para a área de trabalho do Windows - de aquário e sistema solar a uma ilha jurássica com ecossistema. | Python, PySide6, Qt |
+
+<details>
+<summary><b>Mais projetos</b></summary>
+
+- 💿 *[WinParaUSB](https://github.com/HenriqueAlvesAlmeida/winparausb)* - Instala o Windows a partir da ISO oficial em um HD/SSD externo (Windows portátil) ou em outro disco interno.
+- 🧑‍💻 *[GitHub Perfil Pro](https://github.com/HenriqueAlvesAlmeida/github-perfil-pro)* - Monta um perfil profissional no GitHub a partir dos seus projetos: README do perfil, README de cada projeto, licença e código filtrado.
+
+</details>
+
+## 🎓 Formação e certificados
+
+<sub>12 cursos livres · 159 horas de certificação, além da formação acadêmica</sub>
+
+### 🎓 Formação acadêmica
+
+| Curso | Instituição | Ano | Carga |
+|---|---|:-:|:-:|
+| MBA em Gestão Comercial e Vendas | Universidade Estácio de Sá | 2025 | 360 h |
+| Tecnólogo em Análise e Desenvolvimento de Sistemas | Universidade Estácio de Sá | 2023 | - |
+
+### 💻 Tecnologia
+
+| Curso | Instituição | Ano | Carga |
+|---|---|:-:|:-:|
+| Desenvolvimento de Aplicações Web com HTML5, CSS3, JavaScript e PhoneGap | Impacta | 2018 | 60 h |
+| Introdução a Redes de Computadores | Fundação Bradesco (Escola Virtual) | 2023 | 15 h |
+
+### 📈 Liderança e gestão
+
+| Curso | Instituição | Ano | Carga |
+|---|---|:-:|:-:|
+| Desenvolvendo Times de Alta Performance (nota 100) | Enap - Escola Nacional de Administração Pública | 2023 | 30 h |
+| [Liderança comercial e IA: transformando equipes e otimizando resultados com tecnologia](https://cursos.alura.com.br/user/henriquealvesalmeida8/course/lideranca-comercial-ia-transformando-equipes-otimizando-resultados-tecnologia/certificate) | Alura | 2025 | 8 h |
+| [Agentes de mudança: desenvolvendo pessoas para transformação](https://cursos.alura.com.br/user/henriquealvesalmeida8/course/agentes-mudanca-desenvolvendo-pessoas-transformacao/certificate) | Alura | 2025 | 8 h |
+| [Agile Coach: lidere a transformação nas empresas](https://cursos.alura.com.br/user/henriquealvesalmeida8/course/agile-coach/certificate) | Alura | 2025 | 6 h |
+| [Mentoria para líderes: inspirando e desenvolvendo talentos](https://cursos.alura.com.br/user/henriquealvesalmeida8/course/mentoria-lideres-inspirando-desenvolvendo-talentos/certificate) | Alura | 2025 | 6 h |
+| Liderança: como desenvolver times de alta performance | Sebrae | 2023 | 2 h |
+
+### 🤝 Atendimento e vendas
+
+| Curso | Instituição | Ano | Carga |
+|---|---|:-:|:-:|
+| Atendimento ao Cliente | Sebrae | 2022 | 8 h |
+| Atendimento ao Público | Fundação Bradesco (Escola Virtual) | 2023 | 10 h |
+| Qualidade no Atendimento ao Cliente | Sebrae | 2023 | 3 h |
+| Como Aumentar suas Vendas | Sebrae | 2023 | 3 h |
+
+## 🛠️ Tecnologias
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/.NET%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Framework"/>
+  <img src="https://img.shields.io/badge/WinForms-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="WinForms"/>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
+  <img src="https://img.shields.io/badge/WPF-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="WPF"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS"/>
+  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron"/>
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
+  <img src="https://img.shields.io/badge/WMI-444?style=for-the-badge" alt="WMI"/>
+  <img src="https://img.shields.io/badge/Git-444?style=for-the-badge" alt="Git"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
+</p>
+
+## 📊 Estatísticas
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HenriqueAlvesAlmeida&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="estatísticas"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenriqueAlvesAlmeida&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="linguagens"/>
+</p>
+
+---
+
+<p align="center"><sub>Perfil montado com o <b>GitHub Perfil Pro</b> · projetos criados com Vibe Coding + Claude (Anthropic)</sub></p>
