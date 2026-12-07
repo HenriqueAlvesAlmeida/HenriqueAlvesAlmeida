@@ -1,9 +1,11 @@
-<h1 align="center">Olá, eu sou o Henrique Alves 👋</h1>
-<p align="center"><b>Desenvolvedor de software · Tecnólogo em Análise e Desenvolvimento de Sistemas · Ferramentas para Windows, suporte de TI e segurança</b></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:D97757&height=190&section=header&text=Henrique%20Alves&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20de%20software&descSize=17&descAlignY=58&animation=fadeIn" alt="Henrique Alves"/>
+<p align="center"><a href="https://henriquealvesalmeida.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=D97757&center=true&vCenter=true&width=720&lines=Desenvolvedor+de+software;Ferramentas+para+Windows+que+resolvem+problemas+reais;Diagn%C3%B3stico+de+hardware+%C2%B7+Seguran%C3%A7a+%C2%B7+Suporte+de+TI;Tecn%C3%B3logo+em+ADS+%C2%B7+MBA+em+Gest%C3%A3o+Comercial;Vibe+Coding+com+IA+%28Claude%29" alt="Desenvolvedor de software · Ferramentas para Windows que resolvem problemas reais · Diagnóstico de hardware · Segurança · Suporte de TI · Tecnólogo em ADS · MBA em Gestão Comercial · Vibe Coding com IA (Claude)"/></a></p>
 <p align="center">
+  <a href="https://henriquealvesalmeida.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio%20interativo-D97757?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio interativo"/></a>
   <a href="https://www.linkedin.com/in/henrique-alves-020566163/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://komarev.com/ghpvc/?username=HenriqueAlvesAlmeida&label=Visitas&color=0e75b6&style=for-the-badge" alt="visitas"/>
 </p>
+<p align="center"><a href="#-sobre-mim">Sobre mim</a> · <a href="#-o-que-eu-faço">O que eu faço</a> · <a href="#-projetos">Projetos</a> · <a href="#-formação-e-certificados">Formação</a> · <a href="#-tecnologias">Tecnologias</a></p>
 
 ## 👤 Sobre mim
 
@@ -23,15 +25,22 @@ Além da parte técnica, tenho formação em liderança, gestão ágil, atendime
 
 ## 🧰 O que eu faço
 
-| Área | O que eu faço |
-|---|---|
-| *💻 Desenvolvimento de software* | Análise de requisitos e desenvolvimento de aplicativos desktop para Windows em C# (.NET Framework, WinForms), PowerShell (WPF), Python (PySide6) e JavaScript (Electron), com acesso nativo ao sistema (WMI, IOCTL, Raw Input, ganchos de teclado). Base em desenvolvimento web com HTML5, CSS3 e JavaScript. Documentação, modo demonstração e testes em cada projeto. |
-| *🛡️ Segurança da informação* | Remoção de malware e análise de persistência (inicialização, serviços, tarefas, WMI, IFEO, hosts, proxy/PAC, extensões de navegador), quarentena com restauração, consulta de hash no VirusTotal e recuperação de máquinas comprometidas. |
-| *🖥️ Suporte e infraestrutura de TI* | Configuração e manutenção do Windows 10/11, drivers, atualizações, tarefas agendadas, automação com PowerShell, fundamentos de redes de computadores, leitura do log de eventos e laudos técnicos em HTML. |
-| *🔧 Diagnóstico de hardware e manutenção* | SSD, HD, NVMe, memória, placa-mãe, bateria da BIOS e teclado; detecção de discos com capacidade falsificada; montagem, formatação e instalação do Windows, inclusive Windows portátil em disco externo. |
-| *📈 Gestão, liderança e atendimento* | MBA em Gestão Comercial e Vendas e cursos de liderança de equipes de alta performance, Agile Coach, mentoria e atendimento ao cliente. Junto a visão técnica com a de negócio e a do usuário final. |
+<table>
+<tr>
+<td width="50%" valign="top"><h4>💻 Desenvolvimento de software</h4>Análise de requisitos e desenvolvimento de aplicativos desktop para Windows em C# (.NET Framework, WinForms), PowerShell (WPF), Python (PySide6) e JavaScript (Electron), com acesso nativo ao sistema (WMI, IOCTL, Raw Input, ganchos de teclado). Base em desenvolvimento web com HTML5, CSS3 e JavaScript. Documentação, modo demonstração e testes em cada projeto.</td>
+<td width="50%" valign="top"><h4>🛡️ Segurança da informação</h4>Remoção de malware e análise de persistência (inicialização, serviços, tarefas, WMI, IFEO, hosts, proxy/PAC, extensões de navegador), quarentena com restauração, consulta de hash no VirusTotal e recuperação de máquinas comprometidas.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h4>🖥️ Suporte e infraestrutura de TI</h4>Configuração e manutenção do Windows 10/11, drivers, atualizações, tarefas agendadas, automação com PowerShell, fundamentos de redes de computadores, leitura do log de eventos e laudos técnicos em HTML.</td>
+<td width="50%" valign="top"><h4>🔧 Diagnóstico de hardware e manutenção</h4>SSD, HD, NVMe, memória, placa-mãe, bateria da BIOS e teclado; detecção de discos com capacidade falsificada; montagem, formatação e instalação do Windows, inclusive Windows portátil em disco externo.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h4>📈 Gestão, liderança e atendimento</h4>MBA em Gestão Comercial e Vendas e cursos de liderança de equipes de alta performance, Agile Coach, mentoria e atendimento ao cliente. Junto a visão técnica com a de negócio e a do usuário final.</td>
+</tr>
+</table>
 
-## 🧭 Como eu trabalho
+<details>
+<summary><b>🧭 Como eu trabalho</b> (clique para abrir)</summary>
 
 - *Diagnóstico antes da solução:* descubro a causa com evidência, não com tentativa e erro.
 - *Segurança em primeiro lugar:* testes somente leitura por padrão, confirmação antes de apagar, ponto de restauração e quarentena.
@@ -39,24 +48,26 @@ Além da parte técnica, tenho formação em liderança, gestão ágil, atendime
 - *Visão de negócio:* cada projeto nasce de uma dor real de quem usa o computador e é pensado para ser útil, vendável e fácil de manter.
 - *Código aberto e documentado:* cada projeto explica por que existe, como funciona e como usar.
 
-## 🤖 Como eu construo: Vibe Coding com IA
+</details>
 
-Todos os projetos daqui foram criados com *Vibe Coding*. Eu atuo como responsável técnico: identifico o problema, pesquiso a causa, defino o que o programa precisa fazer, testo no meu computador e reviso cada versão. A escrita do código é feita em parceria com o *Claude*, a IA da Anthropic. A ideia, os testes, as decisões e a responsabilidade são minhas; a IA é minha dupla de programação. O código fica aberto para quem quiser conferir, aprender ou melhorar.
+## 🚀 Projetos
 
-```text
-💡 problema real  →  🗣️ descrevo para a IA  →  🧪 testo no meu PC  →  🔍 reviso  →  🚀 publico
-```
+<sub>Clique em um projeto para ver o que ele faz. Os programas prontos ficam na aba <i>Releases</i> de cada um.</sub>
 
-## 🚀 Projetos em destaque
-
-| | Projeto | O que faz | Feito com |
-|:-:|---|---|---|
-| 💽 | *[Saúde dos Discos](https://github.com/HenriqueAlvesAlmeida/saude-dos-discos)* | Verifica a saúde de SSDs, HDs, NVMe e pendrives no Windows e desmascara discos com capacidade falsificada. | C#, .NET Framework 4.8, WinForms |
-| 🛡️ | *[Caça-Ameaças](https://github.com/HenriqueAlvesAlmeida/caca-ameacas)* | Removedor de vírus e de "coisas estranhas" para Windows: usa o motor do Defender e ainda vasculha os esconderijos que os vírus usam para voltar. | C#, .NET Framework 4.8, Microsoft Defender |
-| 🔋 | *[Diagnóstico de Inicialização](https://github.com/HenriqueAlvesAlmeida/diagnostico-inicializacao)* | Descobre por que o PC liga com a tela "Please enter setup to recover BIOS setting - Press F1" e diz como resolver. | C#, .NET Framework 4.8, WMI |
-| ⌨️ | *[Teclado Total](https://github.com/HenriqueAlvesAlmeida/teclado-total)* | Testa cada tecla do teclado, diagnostica e repara falhas no Windows, testa os LEDs e ainda ensina digitação. | C#, .NET Framework 4.8, WinForms |
-| 🎮 | *[RetroHub](https://github.com/HenriqueAlvesAlmeida/retrohub)* | Central de jogos para Windows: junta PS1, PS2, PS3, PSP, Nintendo e Mega Drive numa só tela, com capas, favoritos e controle. | JavaScript, Electron, Node.js |
-| 🌌 | *[AnimaWall](https://github.com/HenriqueAlvesAlmeida/animawall)* | Wallpapers animados e mundos 3D vivos para a área de trabalho do Windows - de aquário e sistema solar a uma ilha jurássica com ecossistema. | Python, PySide6, Qt |
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/HenriqueAlvesAlmeida/saude-dos-discos"><img src="https://raw.githubusercontent.com/HenriqueAlvesAlmeida/saude-dos-discos/main/docs/captura-demo.png" width="100%" alt="Saúde dos Discos"/></a><br><h3>💽 <a href="https://github.com/HenriqueAlvesAlmeida/saude-dos-discos">Saúde dos Discos</a></h3><sub>Hardware · C#, .NET Framework 4.8</sub><p>Verifica a saúde de SSDs, HDs, NVMe e pendrives no Windows e desmascara discos com capacidade falsificada.</p><details><summary>Ver detalhes</summary><ul><li>Lista todos os discos (SSD, HD, NVMe, USB) com selo Saudável / Atenção / Crítico</li><li>Lê o S.M.A.R.T. e o log de saúde NVMe direto do Windows, sem instalar nada</li><li>Vida útil, temperatura, horas ligado e atributos detalhados</li><li>10 testes, incluindo varredura de setores, velocidade e CHKDSK somente leitura</li></ul></details><a href="https://github.com/HenriqueAlvesAlmeida/saude-dos-discos">📖 Ver projeto</a> · <a href="https://github.com/HenriqueAlvesAlmeida/saude-dos-discos/releases/latest">⬇️ Baixar</a></td>
+<td width="50%" valign="top"><h3>🛡️ <a href="https://github.com/HenriqueAlvesAlmeida/caca-ameacas">Caça-Ameaças</a></h3><sub>Segurança · C#, .NET Framework 4.8</sub><p>Removedor de vírus e de "coisas estranhas" para Windows: usa o motor do Defender e ainda vasculha os esconderijos que os vírus usam para voltar.</p><details><summary>Ver detalhes</summary><ul><li>*Faxina completa*: atualiza o Defender, faz a verificação rápida e procura coisas estranhas</li><li>Verifica inicialização, tarefas agendadas, serviços, processos, Winlogon, IFEO e AppInit_DLLs</li><li>Detecta arquivo hosts alterado e proxy/PAC - técnica comum dos vírus bancários brasileiros</li><li>Encontra exclusões escondidas no Defender, extensões forçadas, gatilhos no WMI e atalhos de navegador alterados</li></ul></details><a href="https://github.com/HenriqueAlvesAlmeida/caca-ameacas">📖 Ver projeto</a> · <a href="https://github.com/HenriqueAlvesAlmeida/caca-ameacas/releases/latest">⬇️ Baixar</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>🔋 <a href="https://github.com/HenriqueAlvesAlmeida/diagnostico-inicializacao">Diagnóstico de Inicialização</a></h3><sub>Hardware · C#, .NET Framework 4.8</sub><p>Descobre por que o PC liga com a tela "Please enter setup to recover BIOS setting - Press F1" e diz como resolver.</p><details><summary>Ver detalhes</summary><ul><li>Conta quantas vezes a placa-mãe ligou com a data de fábrica (sinal de bateria CR2032 fraca)</li><li>Modelo da placa-mãe, versão e idade da BIOS</li><li>Compara o relógio do PC com a hora da internet</li><li>Avisa se o DOCP/XMP da memória foi desligado depois que a BIOS zerou</li></ul></details><a href="https://github.com/HenriqueAlvesAlmeida/diagnostico-inicializacao">📖 Ver projeto</a> · <a href="https://github.com/HenriqueAlvesAlmeida/diagnostico-inicializacao/releases/latest">⬇️ Baixar</a></td>
+<td width="50%" valign="top"><a href="https://github.com/HenriqueAlvesAlmeida/teclado-total"><img src="https://raw.githubusercontent.com/HenriqueAlvesAlmeida/teclado-total/main/docs/captura-teste.png" width="100%" alt="Teclado Total"/></a><br><h3>⌨️ <a href="https://github.com/HenriqueAlvesAlmeida/teclado-total">Teclado Total</a></h3><sub>Hardware · C#, .NET Framework 4.8</sub><p>Testa cada tecla do teclado, diagnostica e repara falhas no Windows, testa os LEDs e ainda ensina digitação.</p><details><summary>Ver detalhes</summary><ul><li>Testa todas as teclas, inclusive Win, PrtSc, Menu, AltGr, Shift/Ctrl/Alt da esquerda e da direita, Enter numérico e teclas de mídia</li><li>Layouts ABNT2 e EUA, teste guiado, repique (tecla dupla), tecla presa e anti-ghosting</li><li>Identifica o modelo do teclado (fabricante, VID/PID) e guarda um perfil por modelo</li><li>*Diagnóstico e reparo em 5 passos*: Filtragem/Aderência, repetição, layout, driver, reinstalação do dispositivo e limpeza guiada</li></ul></details><a href="https://github.com/HenriqueAlvesAlmeida/teclado-total">📖 Ver projeto</a> · <a href="https://github.com/HenriqueAlvesAlmeida/teclado-total/releases/latest">⬇️ Baixar</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>🎮 <a href="https://github.com/HenriqueAlvesAlmeida/retrohub">RetroHub</a></h3><sub>Jogos e mídia · JavaScript, Electron</sub><p>Central de jogos para Windows: junta PS1, PS2, PS3, PSP, Nintendo e Mega Drive numa só tela, com capas, favoritos e controle.</p><details><summary>Ver detalhes</summary><ul><li>14 consoles: PS1, PS2, PS3, PSP, NES, SNES, N64, Game Boy, GBA, DS, GameCube, Wii, Switch e Mega Drive</li><li>Encontra jogos e emuladores sozinho nas pastas `Jogos` e `Emuladores`</li><li>Busca de capas automática, favoritos e tempo de jogo</li><li>Navegação completa por controle (Xbox/PlayStation), com teste de botões e vibração</li></ul></details><a href="https://github.com/HenriqueAlvesAlmeida/retrohub">📖 Ver projeto</a></td>
+<td width="50%" valign="top"><a href="https://github.com/HenriqueAlvesAlmeida/animawall"><img src="https://raw.githubusercontent.com/HenriqueAlvesAlmeida/animawall/main/docs/ilha_jurassica_3d.png" width="100%" alt="AnimaWall"/></a><br><h3>🌌 <a href="https://github.com/HenriqueAlvesAlmeida/animawall">AnimaWall</a></h3><sub>Jogos e mídia · Python, PySide6</sub><p>Wallpapers animados e mundos 3D vivos para a área de trabalho do Windows - de aquário e sistema solar a uma ilha jurássica com ecossistema.</p><details><summary>Ver detalhes</summary><ul><li>47 wallpapers: Aurora, Neve, Constelação, Chuva na janela, Lâmpada de lava, pacote Hacker e mais</li><li>🦖 *Ilha Jurássica 3D*: 5 espécies com fome, sono, caça, ninhos, ovos e filhotes; vulcão com erupções</li><li>🛋 *Meu Quarto 3D* com editor: arraste os móveis como num jogo</li><li>Vila dos Gnomos, Quintal, Aquário, Sistema Solar e Buraco Negro em 3D</li></ul></details><a href="https://github.com/HenriqueAlvesAlmeida/animawall">📖 Ver projeto</a></td>
+</tr>
+</table>
 
 <details>
 <summary><b>Mais projetos</b></summary>
@@ -66,25 +77,31 @@ Todos os projetos daqui foram criados com *Vibe Coding*. Eu atuo como responsáv
 
 </details>
 
+## 🤖 Como eu construo: Vibe Coding com IA
+
+Todos os projetos daqui foram criados com *Vibe Coding*. Eu atuo como responsável técnico: identifico o problema, pesquiso a causa, defino o que o programa precisa fazer, testo no meu computador e reviso cada versão. A escrita do código é feita em parceria com o *Claude*, a IA da Anthropic. A ideia, os testes, as decisões e a responsabilidade são minhas; a IA é minha dupla de programação. O código fica aberto para quem quiser conferir, aprender ou melhorar.
+
+```text
+💡 problema real  →  🗣️ descrevo para a IA  →  🧪 testo no meu PC  →  🔍 reviso  →  🚀 publico
+```
+
 ## 🎓 Formação e certificados
 
-<sub>12 cursos livres · 159 horas de certificação, além da formação acadêmica</sub>
+- 🎓 *MBA em Gestão Comercial e Vendas* · Universidade Estácio de Sá · 2025 · 360 h
+- 🎓 *Tecnólogo em Análise e Desenvolvimento de Sistemas* · Universidade Estácio de Sá · 2023
 
-### 🎓 Formação acadêmica
+<details>
+<summary><b>📜 12 certificados · 159 horas</b> (clique para ver)</summary>
 
-| Curso | Instituição | Ano | Carga |
-|---|---|:-:|:-:|
-| MBA em Gestão Comercial e Vendas | Universidade Estácio de Sá | 2025 | 360 h |
-| Tecnólogo em Análise e Desenvolvimento de Sistemas | Universidade Estácio de Sá | 2023 | - |
 
-### 💻 Tecnologia
+*💻 Tecnologia*
 
 | Curso | Instituição | Ano | Carga |
 |---|---|:-:|:-:|
 | Desenvolvimento de Aplicações Web com HTML5, CSS3, JavaScript e PhoneGap | Impacta | 2018 | 60 h |
 | Introdução a Redes de Computadores | Fundação Bradesco (Escola Virtual) | 2023 | 15 h |
 
-### 📈 Liderança e gestão
+*📈 Liderança e gestão*
 
 | Curso | Instituição | Ano | Carga |
 |---|---|:-:|:-:|
@@ -95,7 +112,7 @@ Todos os projetos daqui foram criados com *Vibe Coding*. Eu atuo como responsáv
 | [Mentoria para líderes: inspirando e desenvolvendo talentos](https://cursos.alura.com.br/user/henriquealvesalmeida8/course/mentoria-lideres-inspirando-desenvolvendo-talentos/certificate) | Alura | 2025 | 6 h |
 | Liderança: como desenvolver times de alta performance | Sebrae | 2023 | 2 h |
 
-### 🤝 Atendimento e vendas
+*🤝 Atendimento e vendas*
 
 | Curso | Instituição | Ano | Carga |
 |---|---|:-:|:-:|
@@ -103,6 +120,8 @@ Todos os projetos daqui foram criados com *Vibe Coding*. Eu atuo como responsáv
 | Atendimento ao Público | Fundação Bradesco (Escola Virtual) | 2023 | 10 h |
 | Qualidade no Atendimento ao Cliente | Sebrae | 2023 | 3 h |
 | Como Aumentar suas Vendas | Sebrae | 2023 | 3 h |
+
+</details>
 
 ## 🛠️ Tecnologias
 
@@ -132,6 +151,13 @@ Todos os projetos daqui foram criados com *Vibe Coding*. Eu atuo como responsáv
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenriqueAlvesAlmeida&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="linguagens"/>
 </p>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HenriqueAlvesAlmeida/HenriqueAlvesAlmeida/output/cobrinha-escura.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HenriqueAlvesAlmeida/HenriqueAlvesAlmeida/output/cobrinha.svg"/>
+  <img alt="cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/HenriqueAlvesAlmeida/HenriqueAlvesAlmeida/output/cobrinha.svg"/>
+</picture>
+</p>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,50:1f6feb,100:0d1117&height=110&section=footer" alt=""/>
 <p align="center"><sub>Perfil montado com o <b>GitHub Perfil Pro</b> · projetos criados com Vibe Coding + Claude (Anthropic)</sub></p>
