@@ -1,21 +1,23 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:D97757&height=190&section=header&text=Henrique%20Alves&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20de%20software&descSize=17&descAlignY=58&animation=fadeIn" alt="Henrique Alves"/>
-<p align="center"><a href="https://henriquealvesalmeida.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=D97757&center=true&vCenter=true&width=720&lines=Desenvolvedor+de+software;Ferramentas+para+Windows+que+resolvem+problemas+reais;Diagn%C3%B3stico+de+hardware+%C2%B7+Seguran%C3%A7a+%C2%B7+Suporte+de+TI;Tecn%C3%B3logo+em+ADS+%C2%B7+MBA+em+Gest%C3%A3o+Comercial;Vibe+Coding+com+IA+%28Claude%29" alt="Desenvolvedor de software · Ferramentas para Windows que resolvem problemas reais · Diagnóstico de hardware · Segurança · Suporte de TI · Tecnólogo em ADS · MBA em Gestão Comercial · Vibe Coding com IA (Claude)"/></a></p>
+<p align="center"><a href="https://henriquealvesalmeida.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=D97757&center=true&vCenter=true&width=720&lines=Desenvolvedor+de+software;Ferramentas+para+Windows+que+resolvem+problemas+reais;Suporte+t%C3%A9cnico+%C2%B7+Redes+GPON+%C2%B7+Seguran%C3%A7a;Tecn%C3%B3logo+em+ADS+%C2%B7+MBA+em+Lideran%C3%A7a+%C2%B7+MBA+em+Gest%C3%A3o+Comercial;Vibe+Coding+com+IA+%28Claude%29" alt="Desenvolvedor de software · Ferramentas para Windows que resolvem problemas reais · Suporte técnico · Redes GPON · Segurança · Tecnólogo em ADS · MBA em Liderança · MBA em Gestão Comercial · Vibe Coding com IA (Claude)"/></a></p>
 <p align="center">
   <a href="https://henriquealvesalmeida.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio%20interativo-D97757?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio interativo"/></a>
   <a href="https://www.linkedin.com/in/henrique-alves-020566163/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://komarev.com/ghpvc/?username=HenriqueAlvesAlmeida&label=Visitas&color=0e75b6&style=for-the-badge" alt="visitas"/>
 </p>
-<p align="center"><a href="#-sobre-mim">Sobre mim</a> · <a href="#-o-que-eu-faço">O que eu faço</a> · <a href="#-projetos">Projetos</a> · <a href="#-formação-e-certificados">Formação</a> · <a href="#-tecnologias">Tecnologias</a></p>
+<p align="center"><a href="#-sobre-mim">Sobre mim</a> · <a href="#-o-que-eu-faço">O que eu faço</a> · <a href="#-experiência">Experiência</a> · <a href="#-projetos">Projetos</a> · <a href="#-formação-e-certificados">Formação</a> · <a href="#-tecnologias">Tecnologias</a></p>
 
 ## 👤 Sobre mim
 
-Sou desenvolvedor de software, formado como *Tecnólogo em Análise e Desenvolvimento de Sistemas* pela Universidade Estácio de Sá, onde também concluí o *MBA em Gestão Comercial e Vendas*. Comecei na programação em 2018, com desenvolvimento web (HTML5, CSS3 e JavaScript) na Impacta. Hoje meu foco é criar aplicativos desktop para Windows que resolvem problemas reais de hardware, suporte e segurança.
+Sou desenvolvedor de software, formado como *Tecnólogo em Análise e Desenvolvimento de Sistemas* pela Universidade Estácio de Sá, onde também concluí dois MBAs: *Liderança e Desenvolvimento de Pessoas* (2023) e *Gestão Comercial e Vendas* (2025). Comecei na programação em 2018, com desenvolvimento web (HTML5, CSS3 e JavaScript) na Impacta. Hoje meu foco é criar aplicativos desktop para Windows que resolvem problemas reais de hardware, suporte e segurança.
+
+Na prática, trabalho com suporte técnico e TI desde 2022, atendendo usuários de internet por fibra óptica: roteadores, redes ópticas (GPON) e problemas de conexão. Essa vivência com o usuário final é de onde vêm as ideias dos meus programas.
 
 Aprendo resolvendo problemas de verdade. Quando algo falha num computador (um SSD com capacidade falsa, uma BIOS que perde a configuração, um teclado com tecla falhando, uma máquina invadida), eu investigo a causa até o fim e transformo a solução numa ferramenta que qualquer pessoa consegue usar.
 
 Já desenvolvi *8 aplicativos para Windows* em C#, PowerShell, Python e JavaScript. Eles leem S.M.A.R.T. e NVMe direto do driver, analisam o log de eventos do Windows, caçam a persistência de malware, instalam o Windows em disco externo e capturam o teclado em baixo nível. Todos têm laudo técnico, modo demonstração e foco em segurança: nada é apagado sem confirmação e tudo pode ser desfeito.
 
-Além da parte técnica, tenho formação em liderança, gestão ágil, atendimento e vendas (Enap, Alura, Sebrae e Fundação Bradesco). Isso me ajuda a entender o problema do lado de quem usa, explicar soluções técnicas de forma simples e trabalhar bem em equipe.
+Além da parte técnica, tenho formação em liderança de pessoas, gestão ágil, atendimento e vendas (dois MBAs, Enap, Alura, Sebrae e Fundação Bradesco). Isso me ajuda a entender o problema do lado de quem usa, explicar soluções técnicas de forma simples e trabalhar bem em equipe.
 
 - 🔭 Agora estou construindo: *Teclado Total 1.4 (teste, diagnóstico e reparo de teclados) e AnimaWall 4.0*
 - 🌱 Aprendendo: .NET moderno, redes, segurança no Windows e boas práticas de engenharia de software
@@ -31,11 +33,11 @@ Além da parte técnica, tenho formação em liderança, gestão ágil, atendime
 <td width="50%" valign="top"><h4>🛡️ Segurança da informação</h4>Remoção de malware e análise de persistência (inicialização, serviços, tarefas, WMI, IFEO, hosts, proxy/PAC, extensões de navegador), quarentena com restauração, consulta de hash no VirusTotal e recuperação de máquinas comprometidas.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h4>🖥️ Suporte e infraestrutura de TI</h4>Configuração e manutenção do Windows 10/11, drivers, atualizações, tarefas agendadas, automação com PowerShell, fundamentos de redes de computadores, leitura do log de eventos e laudos técnicos em HTML.</td>
+<td width="50%" valign="top"><h4>🖥️ Suporte e infraestrutura de TI</h4>Suporte técnico em internet por fibra óptica: configuração de roteadores, redes ópticas (GPON) e resolução de problemas de conexão. Configuração e manutenção do Windows 10/11, drivers, atualizações, automação com PowerShell, fundamentos de redes, log de eventos e laudos técnicos em HTML.</td>
 <td width="50%" valign="top"><h4>🔧 Diagnóstico de hardware e manutenção</h4>SSD, HD, NVMe, memória, placa-mãe, bateria da BIOS e teclado; detecção de discos com capacidade falsificada; montagem, formatação e instalação do Windows, inclusive Windows portátil em disco externo.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h4>📈 Gestão, liderança e atendimento</h4>MBA em Gestão Comercial e Vendas e cursos de liderança de equipes de alta performance, Agile Coach, mentoria e atendimento ao cliente. Junto a visão técnica com a de negócio e a do usuário final.</td>
+<td width="50%" valign="top"><h4>📈 Gestão, liderança e atendimento</h4>MBA em Liderança e Desenvolvimento de Pessoas e MBA em Gestão Comercial e Vendas, além de cursos de equipes de alta performance, Agile Coach, mentoria e atendimento ao cliente. Junto a visão técnica com a de negócio, a de pessoas e a do usuário final.</td>
 </tr>
 </table>
 
@@ -49,6 +51,12 @@ Além da parte técnica, tenho formação em liderança, gestão ágil, atendime
 - *Código aberto e documentado:* cada projeto explica por que existe, como funciona e como usar.
 
 </details>
+
+## 💼 Experiência
+
+*Suporte técnico, redes e TI* · 2022 - atual  
+<sub>Atendimento técnico em internet por fibra óptica: configuração de roteadores, redes ópticas (GPON), diagnóstico e resolução de problemas de conexão e suporte aos usuários. Comecei como estagiário de TI e passei para o suporte técnico. É dessa vivência com o usuário final que vêm as ideias dos meus programas.</sub>
+
 
 ## 🚀 Projetos
 
@@ -87,7 +95,8 @@ Todos os projetos daqui foram criados com *Vibe Coding*. Eu atuo como responsáv
 ## 🎓 Formação e certificados
 
 - 🎓 *MBA em Gestão Comercial e Vendas* · Universidade Estácio de Sá · 2025 · 360 h
-- 🎓 *Tecnólogo em Análise e Desenvolvimento de Sistemas* · Universidade Estácio de Sá · 2023
+- 🎓 *MBA em Liderança e Desenvolvimento de Pessoas* · Universidade Estácio de Sá · 2023
+- 🎓 *Tecnólogo em Análise e Desenvolvimento de Sistemas* · Universidade Estácio de Sá · 2018 - 2023
 
 <details>
 <summary><b>📜 12 certificados · 159 horas</b> (clique para ver)</summary>
